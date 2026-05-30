@@ -1,0 +1,4 @@
+- [x] 分析需求，明确功能模块：指标选择、区域筛选、全国趋势、省份热力图、省际对比、区域集群对比、统计卡片
+- [x] 确认数据结构和字段：province, region, year, suicide_rate, prevalence, daly以及其他影响因素
+- [x] 实现完整的render_trend_monitoring()函数，包含所有子功能
+- [ ] 验证代码完整性和语法正确性
